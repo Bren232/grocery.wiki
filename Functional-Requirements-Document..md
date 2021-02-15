@@ -2,11 +2,12 @@
 
 | ID | Requirement | Priority | Comment |
 |--- | ---         | ---      | ---     |
-| 1  |Shop for groceries | High | None  |
-| 2  |Checkout when done | High | None  |
-| 3  |Redeem coupons     | Low  | None  |
-| 4  |Withdraw from ATM  | High | None  |
-| 5  |Pin & Amount       | High | None  |
-| 6  |Cash Back          | Low  | None  |
-| 7  |Receipt & Money    | High | None  |
+| 1  |A user should be able to shop for groceries | High | None  |
+| 2  |A user shall start with an empty cart     | Low  | None  |
+| 3  |A user is able to redeem coupons          | Low  | None  |
+| 4  |A user should be able to complain to a manager| Med | None  |
+| 5  |A user should put their pin & amount      | High | None  |
+| 6  |A user is able to get cash back           | Low  | None  |
+| 7  |A user shall receive a receipt & Money    | High | None  |
+| 8  |A user shall end with a full cart         | High | None  |
 
