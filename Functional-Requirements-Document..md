@@ -19,5 +19,8 @@
 | 15 |A user should be able to make a complain to a manager       | Med  | None  |
 | 16 |A user should be able to complain about broken items        | Med  | None  |
 | 17 |A user should be able to complain about dissatisfied items  | Med  | None  |
+| 18 |A user should be able to register                           | High | None  |
+| 19 |A user should be able to log-in                             | High | None  |
+| 20 |A user should be able to log-out                            | High | None  |
 
 
